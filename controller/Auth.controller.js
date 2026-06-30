@@ -2,7 +2,6 @@ const authModel = require("../models/Auth.model");
 
 const jwt = require("jsonwebtoken");
 
-const cloudinary = require("../config/cloudinary");
 const mongoose = require("mongoose");
 
 const bcrypt = require("bcrypt");
